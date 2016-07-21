@@ -25,7 +25,7 @@ websocket connection이 끊어지거나, Response Match를 관전자에게 돌�
 `{"msg": "notice_user_removed", "id": "jaeeunkim"}`
 
 * [ Response Match ]  
-`{"msg": "response_match", "error": 0, "id": "hyunseokoh", "id2": "seungminshin"}`  
+`{"msg": "response_match", "error": 0, "id1": "hyunseokoh", "id2": "seungminshin"}`  
 `{"msg": "response_match", "error": 1}`  
 error code - 0: 성공, 1: 실패
 
