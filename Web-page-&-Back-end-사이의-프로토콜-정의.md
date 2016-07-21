@@ -15,7 +15,7 @@ websocket connection이 끊어지거나, Response Match를 관전자에게 돌�
 
 ##Back end -> Web Page
 * [ Response User List ]  
-`{"msg": "alluser", "num": 2, "users": {"0": "junsulim", "1": "jaeeunkim"}}`
+`{"msg": "response_user_list", "num": 2, "users": {"0": "junsulim", "1": "jaeeunkim"}}`
 
 * [ Notice User Added ]  
 `{"msg": "notice_user_added", "id": "eunjichung"}`
