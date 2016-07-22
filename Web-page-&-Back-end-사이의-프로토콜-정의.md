@@ -12,20 +12,20 @@ websocket connection이 끊어지거나, Response Match를 관전자에게 돌�
 (패킷명을 request_join_lobby 따위로 바꾸는 것이 나을지도. 논의해보자.)  
 
 * [ Request Match ]  
-`{"msg": "request_match", "id1": "hyunseokoh", "id2": "seungminshin"}`
+`{"msg": "request_match", "users": ["hyunseokoh", "seungminshin"]}`
 
 ##Back end -> Web Page
 * [ Response User List ]  
-`{"msg": "response_user_list", "num": 2, "users": {"0": "junsulim", "1": "jaeeunkim"}}`
+`{"msg": "response_user_list", "users": ["junsulim", "jaeeunkim"]}`
 
 * [ Notice User Added ]  
-`{"msg": "notice_user_added", "id": "eunjichung"}`
+`{"msg": "notice_user_added", "id": "eunjijung"}`
 
 * [ Notice User Removed ]  
 `{"msg": "notice_user_removed", "id": "jaeeunkim"}`
 
 * [ Response Match ]  
-`{"msg": "response_match", "error": 0, "id1": "hyunseokoh", "id2": "seungminshin"}`  
+`{"msg": "response_match", "error": 0, "users": "seungminshin"}`  
 `{"msg": "response_match", "error": 1}`  
 error code - 0: 성공, 1: 실패
 
