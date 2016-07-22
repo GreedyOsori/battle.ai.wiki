@@ -19,10 +19,10 @@ websocket connection이 끊어지거나, Response Match를 관전자에게 돌�
 `{"msg": "response_user_list", "users": ["junsulim", "jaeeunkim"]}`
 
 * [ Notice User Added ]  
-`{"msg": "notice_user_added", "id": "eunjijung"}`
+`{"msg": "notice_user_added", "user": "eunjijung"}`
 
 * [ Notice User Removed ]  
-`{"msg": "notice_user_removed", "id": "jaeeunkim"}`
+`{"msg": "notice_user_removed", "user": "jaeeunkim"}`
 
 * [ Response Match ]  
 `{"msg": "response_match", "error": 0, "users": ["hyunseokoh", "seungminshin"] }`  
