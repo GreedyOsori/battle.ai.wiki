@@ -29,6 +29,9 @@ websocket connection이 끊어지거나, Response Match를 관전자에게 돌�
 `{"msg": "response_match", "error": 1}`  
 error code - 0: 성공, 1: 실패
 
+* [ Send Game Data ]
+`{"msg": "game_data", "game_data": (Data) }`
+
 
 ##흐름도
 ```
@@ -53,4 +56,13 @@ Web page                     Back end                     AI Client
    | <----- Response Match ----- |                             |
    |                             |                             |
    |                             |                             |
+   |                             | --- Request Game Data ----> |
+   |                             |                             |
+   |                             | <-- Response Game Data ---- |
+   |                             |                             |
+   | <----- Send Game Data ----- |                             |
+   |                             |                             |
+   |             '''             |                             |
+   |                             |                             |
+   |
 ```
