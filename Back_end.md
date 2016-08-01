@@ -31,11 +31,11 @@
  플레이어와 GameLogic에 정보를 전달하는 서버. 게임 로그도 저장할 예정.
 
 
-*  void request(pid, messageType, JSON)
+*  void request(pid, messageType, dict())
 
  GameLogic에서 호출하는 함수. 해당 pid 플레이어에게 어떤 액션을 취할 것인지 요청을 보낸다. 
  반환되는 messageType에 따라 적합한 액션인지 검사한다. 
- 실시간 게임판의 정보를 JSON으로 전달한다.
+ 실시간 게임판의 정보를 dictionary로 전달한다.
  onEnd() 실행 후 게임의 승패 결과도 알린다.
 
  
